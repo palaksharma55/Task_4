@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All 24 products appear,24 of 24 shown; repeated ID warning shown,Pass,T01.png
+T02,Missing or empty input,No products found message,0 products; No products found,Pass,T02.png
+T03,Constraint violation (stock -1 and missing price),Invalid records are flagged,2 records flagged with data errors,Pass,T03.png
+T04,Keyboard navigation,Logical Tab order; Reset works with Enter and Space,Skip link > search > category > reset; Enter and Space reset; Shift+Tab goes back,Pass,T04.png
+T05,Mobile and desktop widths (320 375 768 1280),No horizontal scrolling,Page width equals screen width at all four,Pass,T05.png

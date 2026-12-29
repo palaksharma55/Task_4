@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.5; color: #1a1a1a; background: #f5f6f8; }
+header, main { max-width: 1000px; margin: 0 auto; padding: 16px; }
+h1 { margin: 0; }
+.skip-link { position: absolute; left: 8px; top: -60px; background: #fff; padding: 8px 12px; }
+.skip-link:focus { top: 8px; }
+:focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }
+form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+form div { flex: 1 1 200px; }
+label { display: block; font-weight: 600; }
+input, select, button { width: 100%; min-height: 44px; padding: 8px; font: inherit; border: 1px solid #666; border-radius: 6px; background: #fff; }
+form button { width: auto; cursor: pointer; }
+#products { list-style: none; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+#products li { background: #fff; border: 1px solid #ccc; border-radius: 8px; padding: 12px; overflow-wrap: anywhere; }
+#products h2 { margin: 0; font-size: 1.1rem; }
+.out, .invalid, #warning { color: #a30000; font-weight: 600; }

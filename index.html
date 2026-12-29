@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retail Storefront - Test Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to products</a>
+  <header>
+    <h1>Retail Storefront</h1>
+    <p>Test demo, synthetic data</p>
+  </header>
+  <main id="main" tabindex="-1">
+    <form id="filters" role="search">
+      <div>
+        <label for="search">Search by name or ID</label>
+        <input id="search" type="search" autocomplete="off">
+      </div>
+      <div>
+        <label for="category">Category</label>
+        <select id="category"><option value="">All categories</option></select>
+      </div>
+      <button type="reset">Reset filters</button>
+    </form>
+    <p id="status" role="status">Loading products...</p>
+    <p id="warning" hidden></p>
+    <ul id="products"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
